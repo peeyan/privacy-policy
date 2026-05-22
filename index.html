@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AI Prompt Vault</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 720px; margin: 48px auto; padding: 0 24px; color: #1a1a2e; line-height: 1.7; }
+    h1 { color: #6C63FF; }
+    h2 { border-bottom: 2px solid #6C63FF; padding-bottom: 6px; margin-top: 40px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid #ddd; }
+    th { background: #f5f4ff; }
+    a { color: #6C63FF; }
+    .meta { color: #666; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy — AI Prompt Vault</h1>
+<p class="meta">Last updated: 2026-05-22 &nbsp;|&nbsp; Developer: dekoboko Company &nbsp;|&nbsp; Contact: <a href="mailto:miyahei8290@gmail.com">miyahei8290@gmail.com</a></p>
+
+<h2>Overview</h2>
+<p>AI Prompt Vault is a Chrome extension that saves your prompts locally on your own device. We are committed to protecting your privacy. This policy explains clearly what data we collect (and what we don't).</p>
+
+<h2>1. Data We Collect</h2>
+<h3>Prompt Data</h3>
+<p>Your prompts (title, body, tags, timestamps) are stored <strong>exclusively</strong> in <code>chrome.storage.local</code> on your own device. This data <strong>never leaves your device</strong> and is <strong>never transmitted to our servers</strong> — because we have no servers.</p>
+
+<h3>Payment Data</h3>
+<p>If you upgrade to the Pro plan, payment is processed by <strong>ExtensionPay</strong> (powered by Stripe). We <strong>never receive, store, or process</strong> your credit card number or billing information. ExtensionPay provides us only a boolean: <code>paid: true</code> or <code>paid: false</code>.</p>
+<ul>
+  <li>Stripe's privacy policy: <a href="https://stripe.com/privacy" target="_blank">https://stripe.com/privacy</a></li>
+  <li>ExtensionPay's privacy policy: <a href="https://extensionpay.com/privacy" target="_blank">https://extensionpay.com/privacy</a></li>
+</ul>
+
+<h2>2. Data We Do NOT Collect</h2>
+<table>
+  <tr><th>What</th><th>Why we don't collect it</th></tr>
+  <tr><td>Browsing history</td><td>Not needed. We only inject prompts when you explicitly click "Insert".</td></tr>
+  <tr><td>Personal information</td><td>Not needed for any feature.</td></tr>
+  <tr><td>Analytics / telemetry</td><td>We do not embed any analytics SDK.</td></tr>
+  <tr><td>Cookies</td><td>We do not use cookies of any kind.</td></tr>
+  <tr><td>Clipboard contents</td><td>We only write to clipboard when you click "Copy". We never read it.</td></tr>
+</table>
+
+<h2>3. How Data Is Stored</h2>
+<table>
+  <tr><th>Item</th><th>Detail</th></tr>
+  <tr><td>Storage location</td><td><code>chrome.storage.local</code> (your device only)</td></tr>
+  <tr><td>Storage key</td><td><code>ai_prompt_vault_v1</code></td></tr>
+  <tr><td>Format</td><td>JSON</td></tr>
+  <tr><td>Persistence</td><td>Data persists until you delete it within the extension, or uninstall the extension.</td></tr>
+</table>
+
+<h2>4. Network Communications</h2>
+<p>The extension makes network requests <strong>only</strong> in the following cases:</p>
+<table>
+  <tr><th>When</th><th>Where</th><th>What</th></tr>
+  <tr><td>You click "Upgrade to Pro"</td><td>pay.extensionpay.com</td><td>Opens ExtensionPay payment page</td></tr>
+  <tr><td>Extension starts up (Pro plan)</td><td>pay.extensionpay.com</td><td>Verifies paid status (true/false)</td></tr>
+</table>
+<p>No other network requests are made under any circumstances.</p>
+
+<h2>5. Third-Party Services</h2>
+<table>
+  <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
+  <tr><td>ExtensionPay</td><td>Payment processing for Pro plan</td><td><a href="https://extensionpay.com/privacy" target="_blank">extensionpay.com/privacy</a></td></tr>
+  <tr><td>Stripe</td><td>Credit card processing (via ExtensionPay)</td><td><a href="https://stripe.com/privacy" target="_blank">stripe.com/privacy</a></td></tr>
+</table>
+<p>We do not integrate any advertising networks, analytics platforms, or social media SDKs.</p>
+
+<h2>6. Your Rights (GDPR / CCPA)</h2>
+<p>Since we store no personal data on our servers, most data rights are exercised directly on your device:</p>
+<table>
+  <tr><th>Right</th><th>How to exercise it</th></tr>
+  <tr><td>Right to access</td><td>Open the extension popup — all your data is visible there.</td></tr>
+  <tr><td>Right to delete</td><td>Use the delete button in the extension, or uninstall the extension entirely.</td></tr>
+  <tr><td>Right to data portability</td><td>Coming in v0.3: JSON export feature. Currently: uninstall removes all data.</td></tr>
+  <tr><td>Right to rectification</td><td>Edit your prompts directly in the extension.</td></tr>
+</table>
+<p>For payment-related data rights, please contact ExtensionPay/Stripe directly or email us at <a href="mailto:miyahei8290@gmail.com">miyahei8290@gmail.com</a>.</p>
+
+<h2>7. Children's Privacy</h2>
+<p>AI Prompt Vault is not directed at children under 13 (or under 16 in the EU). We do not knowingly collect any data from children.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We will update this policy if our data practices change. The "Last updated" date at the top reflects any changes. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+<h2>9. Contact</h2>
+<p>For privacy questions or data requests:<br />
+<strong>Email:</strong> <a href="mailto:miyahei8290@gmail.com">miyahei8290@gmail.com</a><br />
+<strong>Developer:</strong> dekoboko Company</p>
+
+</body>
+</html>
